@@ -21,3 +21,7 @@ Next.js 16, next-intl, MongoDB, Mongoose, Tailwind CSS, Docker.
 ## Engineering practices
 
 Release scripts, canonical URLs, redirects and backup tooling.
+
+## Delivery architecture
+
+The production application combines Next.js 16 App Router, next-intl localization, MongoDB/Mongoose and Tailwind. The public site and administration interface share the application. Release tooling includes redirect-map generation and verification, canonical URL handling, historical rollback records and database backup comparison utilities. Two local development paths are documented: Docker and Node.js 22. The repository also includes a SHA-256 file integrity manifest and anonymized traffic aggregation tooling.
