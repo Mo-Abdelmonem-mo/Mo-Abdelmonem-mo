@@ -146,3 +146,7 @@ Manaro demonstrates the ability to translate business operations into a structur
 The underlying implementation is not published in this public profile.
 
 This case study contains only high-level, non-sensitive product and engineering information. It does not expose customer data, credentials, private configuration, internal infrastructure details, or proprietary source code.
+
+## Engineering accountability
+
+The case study describes implemented capabilities and engineering decisions; it does not imply independent security certification or unrestricted commercial availability.
