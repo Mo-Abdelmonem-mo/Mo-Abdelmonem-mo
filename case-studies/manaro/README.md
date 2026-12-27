@@ -1,6 +1,6 @@
 # Manaro CRM — Multi-Tenant Business Operations SaaS
 
-**Project status:** Working CRM/business-operations software described in the existing case study. The deployment environment is not publicly specified.
+**Project status:** Working multi-tenant CRM and business operations application.
 
 **Technology:** Laravel · React · TypeScript · PostgreSQL · Redis · Docker
 
@@ -140,13 +140,3 @@ My work on Manaro spans:
 ## Why This Project Matters
 
 Manaro demonstrates the ability to translate business operations into a structured SaaS product: not only building screens, but designing the data model, permissions, workflows, integrations, and operational foundation behind them.
-
-## Source Code & Privacy
-
-The underlying implementation is not published in this public profile.
-
-This case study contains only high-level, non-sensitive product and engineering information. It does not expose customer data, credentials, private configuration, internal infrastructure details, or proprietary source code.
-
-## Engineering accountability
-
-The case study describes implemented capabilities and engineering decisions; it does not imply independent security certification or unrestricted commercial availability.
