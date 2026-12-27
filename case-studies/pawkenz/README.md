@@ -2,7 +2,7 @@
 
 **Operational status:** Working AI commerce application tested in a controlled development environment; customer-facing production release is not yet active.
 
-**Technology:** Node.js · TypeScript · Fastify · OpenAI API · Shopify GraphQL · WhatsApp Cloud API · PostgreSQL
+**Technology:** Node.js · TypeScript · Fastify · OpenAI Responses API · Shopify GraphQL · WhatsApp Cloud API · PostgreSQL
 
 The Pawkenz agent searches live Shopify product information, retrieves pricing and availability, and supports controlled multilingual WhatsApp conversations. Backend safeguards keep customer-facing answers grounded in the store's data.
 
@@ -179,9 +179,3 @@ My work on the project spans:
 The engineering foundation includes the backend, Shopify catalog tools, AI orchestration, grounded response rendering, offline evaluation, PostgreSQL support, cart workflow development, and WhatsApp integration work.
 
 The system remains intentionally conservative about production readiness: customer-facing production deployment is kept separate from controlled developer validation.
-
-## Source Code & Privacy
-
-The implementation source code is maintained in a **private repository** and is intentionally not published here.
-
-This case study contains only high-level, non-sensitive product and engineering information. It does not expose credentials, customer data, private infrastructure, internal configuration, or proprietary implementation code.

@@ -1,6 +1,6 @@
 # QlinicPro — Multi-Tenant Veterinary Clinic SaaS
 
-**Operational status:** Working full-stack veterinary clinic SaaS application with a [public product website](https://qlinic.tech/) and a [demo login](https://demo.qlinic.tech/login); demo access may require credentials.
+**Operational status:** Working full-stack veterinary clinic SaaS application with a [public product website](https://qlinic.tech/) and [pricing page](https://qlinic.tech/pricing/) and a [demo login](https://demo.qlinic.tech/login); the demo provides role-based access to sample data.
 
 **Technology:** Laravel · React · TypeScript · PostgreSQL · Redis · Docker
 
@@ -117,9 +117,3 @@ My work on QlinicPro spans:
 - Integration architecture
 - Engineering quality, testing, debugging, and release readiness
 - AI-assisted engineering workflows with human ownership of architecture, review, and delivery decisions
-
-## Source Code & Privacy
-
-The production source code is maintained in a **private repository** and is intentionally not published here.
-
-This case study contains only non-sensitive, high-level product and engineering information. It does not expose credentials, private implementation details, customer data, internal configuration, or proprietary source code.

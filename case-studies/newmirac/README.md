@@ -184,8 +184,8 @@ My work on NewMirac spans:
 
 NewMirac is an actively evolving engineering system. The implemented platform foundation includes governed execution, routing, provider/model administration, project-aware workflows, verification, and control interfaces, while later architecture stages continue to be developed behind explicit implementation and approval gates.
 
-## Source Code & Privacy
+## Verification
 
-The engineering system source code is maintained in a **private repository** and is intentionally not published here.
+NewMirac Browser QA and Security QA complement the execution system with browser-based functional checks, regression evidence, accessibility diagnostics and authorized security review. The verification interfaces keep evidence available for human engineering decisions rather than equating agent completion with acceptance.
 
-This case study contains only high-level, non-sensitive product and engineering information. It does not expose credentials, private infrastructure, internal configuration, proprietary implementation code, or project secrets.
+[Verification capabilities](../newmirac-qa/README.md).

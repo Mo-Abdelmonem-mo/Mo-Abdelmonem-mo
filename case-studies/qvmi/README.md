@@ -28,6 +28,16 @@ QVMI supports veterinary market intelligence, scientific research, source-linked
 
 Product and technical architecture, full-stack and AI workflow design, integration, engineering validation, and delivery ownership.
 
-## Source code and privacy
+## AI engineering practices
 
-The operating instance, repository, research data, private documents, account access, and customer/commercial datasets remain private. This page is a high-level description, not a source release or authorization to distribute Qvetech's data.
+Retrieval-augmented research, source provenance, task-level evaluation, deterministic calculations, provider budget controls and human review are central to the research workflow.
+
+## Research workflow and evaluation
+
+The platform separates evidence retrieval, AI-assisted synthesis and deterministic calculations. Research outputs retain source links so reviewers can inspect the underlying evidence. Provider configuration and budget controls are separate from research execution.
+
+A key engineering lesson was that successful report generation does not prove successful research. Retrieval coverage and task completion must be evaluated separately from output formatting. This led to a focus on evidence completeness, source relevance, citation traceability and human review rather than treating a generated document as the acceptance criterion.
+
+## My engineering contribution
+
+I designed the research workflow, knowledge and evidence model, AI integration boundaries and reporting architecture, and led full-stack implementation and validation. The system is used internally at Qvetech. Scientific conclusions remain subject to expert review.
