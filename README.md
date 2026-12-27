@@ -25,7 +25,7 @@ Designed governed engineering workflows coordinating coding agents, model select
 Developed a multi-provider coding workspace integrating Claude Code, Codex and OpenCode with isolated execution, persistent sessions, streaming, file management, live previews, usage monitoring and administrative controls. React, TypeScript, AI SDK, OpenSandbox, Docker, PostgreSQL, Redis, S3-compatible storage.
 
 ### [Q360](./case-studies/q360/README.md) — Agentic Enterprise Management Platform
-Architected an integrated business platform spanning 14 modules and eight specialized AI agent roles, with event-driven workflows, role-based access, approval gates and audit trails.
+Architected an integrated business platform spanning integrated business modules and specialized AI agent roles, with event-driven workflows, role-based access, approval gates and audit trails.
 
 ### [QVMI — AI Research & Market Intelligence](./case-studies/qvmi/README.md)
 Developed evidence-linked research workflows, RAG, knowledge management, source verification, deterministic analytics, AI evaluation and human-reviewed reporting. Laravel, React, TypeScript, PostgreSQL, Redis.
