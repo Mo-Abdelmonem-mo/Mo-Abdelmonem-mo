@@ -22,6 +22,8 @@ Python, FastAPI, faster-whisper, CTranslate2, React.
 
 Separation of inference and UI, reviewable transcripts and explicit processing boundaries.
 
-## Privacy
+## Audio processing design
 
-This case study describes implemented engineering capabilities. Proprietary code, credentials and customer data are not published. No commercial availability or security certification is implied.
+Audio is passed through a Python service to faster-whisper, using CTranslate2 for inference. Transcription and translation are separate application concerns, with a React interface presenting reviewable text. Arabic output is a product requirement rather than an incidental language option.
+
+I implemented the speech-processing integration and application workflow so users can inspect the transcript and translated text instead of relying on an opaque generated answer. The system separates model inference from the interface and API boundary, making the processing path easier to test and maintain.
