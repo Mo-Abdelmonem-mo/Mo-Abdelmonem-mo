@@ -27,7 +27,3 @@ Qvetech Vet Hub brings together professional profiles, communities, online confe
 ## My contribution
 
 Product architecture, full-stack engineering direction, integration and delivery decisions, verification, and operational release coordination.
-
-## Source code and privacy
-
-The platform runs in a restricted environment. No private application URL, source code, participant information, company data, infrastructure access, or internal release artifacts are disclosed here.
