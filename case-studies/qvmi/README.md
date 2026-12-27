@@ -31,3 +31,7 @@ Product and technical architecture, full-stack and AI workflow design, integrati
 ## Source code and privacy
 
 The operating instance, repository, research data, private documents, account access, and customer/commercial datasets remain private. This page is a high-level description, not a source release or authorization to distribute Qvetech's data.
+
+## AI engineering practices
+
+Retrieval-augmented research, source provenance, task-level evaluation, deterministic calculations, provider budget controls and human review are central to the research workflow.
