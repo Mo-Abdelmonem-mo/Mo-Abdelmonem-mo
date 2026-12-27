@@ -18,10 +18,10 @@ I bring 13+ years of technical experience, combining hands-on software engineeri
 ### [NewMirac — Multi-Agent AI Engineering System](./case-studies/newmirac/README.md)
 Designed governed engineering workflows coordinating coding agents, model selection, MCP tools, approval checkpoints and outcome verification. Python, React, TypeScript.
 
-### Agent Workspace — AI-Powered Software Engineering Platform
-Developed a multi-provider coding workspace integrating Claude Code, Codex and OpenCode with isolated execution, persistent sessions, streaming, file management, live previews, usage monitoring and administrative controls. React, TypeScript, NestJS, AI SDK, OpenSandbox, Docker, PostgreSQL, Redis, S3-compatible storage.
+### [Agent Workspace](./case-studies/agent-workspace/README.md) — AI-Powered Software Engineering Platform
+Developed a multi-provider coding workspace integrating Claude Code, Codex and OpenCode with isolated execution, persistent sessions, streaming, file management, live previews, usage monitoring and administrative controls. React, TypeScript, AI SDK, OpenSandbox, Docker, PostgreSQL, Redis, S3-compatible storage.
 
-### Q360 — Agentic Enterprise Management Platform
+### [Q360](./case-studies/q360/README.md) — Agentic Enterprise Management Platform
 Architected an integrated business platform spanning 14 modules and eight specialized AI agent roles, with event-driven workflows, role-based access, approval gates and audit trails.
 
 ### [QVMI — AI Research & Market Intelligence](./case-studies/qvmi/README.md)
@@ -30,23 +30,23 @@ Developed evidence-linked research workflows, RAG, knowledge management, source 
 ### [VetifyPro / Nova — Applied Clinical AI](./case-studies/vetifypro/README.md)
 Developed and integrated speech transcription, LLM-assisted clinical documentation and application APIs, including gRPC service integrations and cloud-backed components. Python, Django, Next.js, NestJS, Docker, AWS.
 
-### BreezeCare / ClinicCare — Multi-Specialty Healthcare SaaS
+### [BreezeCare / ClinicCare](./case-studies/breezecare/README.md) — Multi-Specialty Healthcare SaaS
 Led modular multi-tenant architecture for appointments, clinical workflows, billing, POS, inventory and branch-level access. Laravel, React, TypeScript, Inertia, PostgreSQL, Redis.
 
 ## AI and intelligent applications
 
-- **NewMirac Browser QA & Security QA:** Browser automation, regression verification, security review and governed engineering evidence.
-- **Rosetta Voice:** Multilingual transcription and Arabic translation pipelines using Python, FastAPI, faster-whisper and React.
+- **[NewMirac Browser QA & Security QA](./case-studies/newmirac-qa/README.md):** Browser automation, regression verification, security review and governed engineering evidence.
+- **[Rosetta Voice](./case-studies/rosetta-voice/README.md):** Multilingual transcription and Arabic translation pipelines using Python, FastAPI, faster-whisper and React.
 - **[Pawkenz — AI Commerce Agent](./case-studies/pawkenz/README.md):** Grounded product discovery, pricing and inventory integrations, validated tool actions and bilingual conversations. TypeScript, Fastify, OpenAI Responses API, Shopify GraphQL, WhatsApp.
-- **Buddy AI:** Contextual pet-care assistance and permission-aware workflows.
+- **[Buddy AI](./case-studies/buddy/README.md):** Contextual pet-care assistance and permission-aware workflows.
 - **[GALVmed / VetAtlas — Geospatial Disease Intelligence](./case-studies/galvmed/README.md):** Interactive disease maps, source-linked evidence, analytical filters and reporting. Laravel, React, PostgreSQL/PostGIS.
 
 ## Enterprise software and SaaS
 
 - **[Qvetech Vet Hub](./case-studies/qvetech-vet-hub/README.md):** Real-time collaboration, messaging, communities, conferences and event management. Next.js, Laravel, LiveKit, PostgreSQL, Redis.
 - **[QlinicPro](./case-studies/qlinic/README.md):** Veterinary clinic management, multi-branch operations, patient records, billing and inventory. [Product website](https://qlinic.tech/).
-- **AL BAZ ERP:** Integrated logistics, procurement, sales, treasury and accounting workflows.
-- **ADEMIX-VET:** Full-stack web application with administrative workflows, multilingual content and release tooling. Next.js, MongoDB, Mongoose.
+- **[AL BAZ ERP](./case-studies/al-baz/README.md):** Integrated logistics, procurement, sales, treasury and accounting workflows.
+- **[ADEMIX-VET](./case-studies/ademix-vet/README.md):** Full-stack web application with administrative workflows, multilingual content and release tooling. Next.js, MongoDB, Mongoose.
 - **[Manaro CRM](./case-studies/manaro/README.md):** Multi-tenant customer relationships, contacts, permissions and business operations.
 
 ## Engineering approach
@@ -57,6 +57,6 @@ Project descriptions focus on implemented capabilities, not claims of commercial
 
 ## Connect
 
-Open to remote opportunities from Egypt and relocation across the GCC.
+Open to remote opportunities worldwide and international relocation.
 
 [LinkedIn](https://www.linkedin.com/in/mohamed-abdelmonem-ai/) · [Personal website](https://mo-abdelmonem.com)
