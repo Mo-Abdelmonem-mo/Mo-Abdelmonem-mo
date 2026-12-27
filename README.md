@@ -4,7 +4,7 @@
 
 Agentic AI · Enterprise AI Solutions · Full-Stack SaaS · Solution Architecture
 
-I bring 13+ years in technology, including 7+ years of professional software delivery, combining hands-on software engineering, product architecture and technical leadership. I translate business requirements into integrated software and AI solutions, from discovery and implementation to testing, delivery and operational support.
+I bring 7+ years of professional software engineering experience, combining hands-on software engineering, product architecture and technical leadership. I translate business requirements into integrated software and AI solutions, from discovery and implementation to testing, delivery and operational support.
 
 ## Core expertise
 
