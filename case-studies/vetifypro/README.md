@@ -28,6 +28,10 @@ VetifyPro combines an interactive veterinary product, Python-based AI services, 
 
 My engineering work includes AI-service integration, product and full-stack development, architecture, testing, debugging, and delivery coordination. This case study does not claim authorship of third-party platform components.
 
-## Source code and privacy
+## Integration and delivery
 
-The implementation is private. No source code, infrastructure credentials, patient records, private service endpoints, deployment configuration, or customer information is published in this case study.
+The web application communicates with a NestJS backend-for-frontend, which integrates with existing practice-management services through generated gRPC interfaces. A separate Python/Django service handles transcription and language-model workflows. Practice-data ingestion is separated from interactive application requests.
+
+My contribution focused on integrating AI capabilities into the existing product architecture, connecting frontend workflows to backend services, debugging cross-service behavior and coordinating environment-specific delivery. This required working within established external API contracts rather than replacing the underlying practice-management platform.
+
+Development, staging and production release environments are separated. Automated QA and integration checks support delivery across those boundaries. The engineering value is the integration of applied AI into a wider software product, not a standalone chatbot.
