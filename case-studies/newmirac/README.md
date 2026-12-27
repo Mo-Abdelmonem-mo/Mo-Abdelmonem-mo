@@ -189,3 +189,7 @@ NewMirac is an actively evolving engineering system. The implemented platform fo
 The engineering system source code is maintained in a **private repository** and is intentionally not published here.
 
 This case study contains only high-level, non-sensitive product and engineering information. It does not expose credentials, private infrastructure, internal configuration, proprietary implementation code, or project secrets.
+
+## Engineering accountability
+
+The case study describes implemented capabilities and engineering decisions; it does not imply independent security certification or unrestricted commercial availability.
