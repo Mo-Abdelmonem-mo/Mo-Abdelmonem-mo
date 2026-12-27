@@ -1,6 +1,6 @@
 # Qvetech Vet Hub — Veterinary Networking and Conference Platform
 
-**Operational status:** Working internal production platform, used by Qvetech's team. Current documented release: `v1.1.0-studio-rc.15` (13 November 2026). External commercial access is still being prepared.
+**Operational status:** Internal production platform with restricted access. Recording and external broadcast availability are subject to release and operational controls.
 
 **Technology:** Next.js · React · TypeScript · Laravel · PostgreSQL · Redis · LiveKit · Reverb · Docker
 
@@ -12,7 +12,7 @@ Qvetech Vet Hub brings together professional profiles, communities, online confe
 
 - Professional profiles, organizations, content feeds, and community features.
 - Event and conference management, including programmes, speakers, invitations, and organizational branding.
-- Online live rooms, broadcast workflows, recordings, and attendance-related features.
+- Online live rooms and attendance-related features; recording and broadcast workflows are separately controlled.
 - Consultations, messaging, networking, administrative controls, and role-aware experiences.
 - English and Arabic product interfaces.
 
