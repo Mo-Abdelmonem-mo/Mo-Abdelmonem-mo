@@ -21,7 +21,3 @@ Next.js 16, next-intl, MongoDB, Mongoose, Tailwind CSS, Docker.
 ## Engineering practices
 
 Release scripts, canonical URLs, redirects and backup tooling.
-
-## Privacy
-
-This case study describes implemented engineering capabilities. Proprietary code, credentials and customer data are not published. No commercial availability or security certification is implied.
