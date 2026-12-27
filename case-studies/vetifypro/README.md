@@ -2,7 +2,7 @@
 
 **Operational status:** Working AI-assisted veterinary software platform with documented development, staging, and production environments. Access is restricted.
 
-**Technology:** Python · Django/DRF · Next.js · NestJS · TypeScript · gRPC · Docker · CI/CD
+**Technology:** Python · Django/DRF · Next.js · NestJS · TypeScript · gRPC · Docker · AWS · CI/CD
 
 VetifyPro combines an interactive veterinary product, Python-based AI services, APIs, and practice-data processing. Its AI services support language-model and transcription workflows; its web application connects through backend APIs to the wider practice-management platform.
 
