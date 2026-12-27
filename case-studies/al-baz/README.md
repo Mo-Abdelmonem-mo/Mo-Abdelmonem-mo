@@ -21,7 +21,3 @@ ERP application services, relational business data and reporting.
 ## Engineering practices
 
 Consistent business records and deterministic financial workflows.
-
-## Privacy
-
-This case study describes implemented engineering capabilities. Proprietary code, credentials and customer data are not published. No commercial availability or security certification is implied.
