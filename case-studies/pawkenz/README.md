@@ -179,9 +179,3 @@ My work on the project spans:
 The engineering foundation includes the backend, Shopify catalog tools, AI orchestration, grounded response rendering, offline evaluation, PostgreSQL support, cart workflow development, and WhatsApp integration work.
 
 The system remains intentionally conservative about production readiness: customer-facing production deployment is kept separate from controlled developer validation.
-
-## Source Code & Privacy
-
-The implementation source code is maintained in a **private repository** and is intentionally not published here.
-
-This case study contains only high-level, non-sensitive product and engineering information. It does not expose credentials, customer data, private infrastructure, internal configuration, or proprietary implementation code.
