@@ -35,3 +35,7 @@ I designed the agent integration, workspace lifecycle and administrative control
 ## Delivered scope
 
 Three distinct coding agents are integrated into a single workspace. The implementation separates agent execution from account administration and provider spending controls. This is a capability count, not a claim about customer adoption.
+
+## Documented delivery evidence
+
+Three coding agents share the workspace interface. The source documentation records Node.js 24, pnpm 10 and Docker Compose v2 as runtime requirements. Browser tests exercise real sandboxes and agent programs with a scripted model, allowing verification without live provider spending. Refresh recovery uses Redis, while PostgreSQL persists chats. Application spending reservations stop new turns from starting; they are not a guarantee of a provider-side hard spending cap.
