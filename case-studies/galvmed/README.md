@@ -159,13 +159,3 @@ Although the domain is animal-health intelligence, the underlying engineering pa
 - research and decision-support platforms
 
 The core problem is the same: combine multiple data sources into a trustworthy analytical product without losing provenance or consistency.
-
-## Source Code & Privacy
-
-The application source code is maintained in a **private repository** and is intentionally not published here.
-
-This case study contains only high-level, non-sensitive product and engineering information. It does not expose credentials, private source data, customer information, internal configuration, or proprietary implementation code.
-
-## Engineering accountability
-
-The case study describes implemented capabilities and engineering decisions; it does not imply independent security certification or unrestricted commercial availability.
