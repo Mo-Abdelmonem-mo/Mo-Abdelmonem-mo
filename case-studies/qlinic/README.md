@@ -123,3 +123,7 @@ My work on QlinicPro spans:
 The production source code is maintained in a **private repository** and is intentionally not published here.
 
 This case study contains only non-sensitive, high-level product and engineering information. It does not expose credentials, private implementation details, customer data, internal configuration, or proprietary source code.
+
+## Engineering accountability
+
+The case study describes implemented capabilities and engineering decisions; it does not imply independent security certification or unrestricted commercial availability.
